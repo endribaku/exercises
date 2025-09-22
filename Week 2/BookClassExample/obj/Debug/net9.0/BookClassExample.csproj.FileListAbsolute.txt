@@ -1,0 +1,14 @@
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/obj/Debug/net9.0/BookClassExample.GeneratedMSBuildEditorConfig.editorconfig
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/obj/Debug/net9.0/BookClassExample.AssemblyInfoInputs.cache
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/obj/Debug/net9.0/BookClassExample.AssemblyInfo.cs
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/obj/Debug/net9.0/BookClassExample.csproj.CoreCompileInputs.cache
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/bin/Debug/net9.0/BookClassExample
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/bin/Debug/net9.0/BookClassExample.deps.json
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/bin/Debug/net9.0/BookClassExample.runtimeconfig.json
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/bin/Debug/net9.0/BookClassExample.dll
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/bin/Debug/net9.0/BookClassExample.pdb
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/obj/Debug/net9.0/BookClassExample.dll
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/obj/Debug/net9.0/refint/BookClassExample.dll
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/obj/Debug/net9.0/BookClassExample.pdb
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/obj/Debug/net9.0/BookClassExample.genruntimeconfig.cache
+/Users/endribaku/Documents/Internship/dev.al/Week 2/BookClassExample/obj/Debug/net9.0/ref/BookClassExample.dll
